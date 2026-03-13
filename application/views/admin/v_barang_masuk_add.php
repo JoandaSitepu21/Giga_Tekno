@@ -172,7 +172,7 @@ $c = $q->row_array();
       <!-- Content Header (Page header) -->
       <section class="content-header">
         <h1>
-          Tambah Data Barang Masuk
+          Barang Masuk
           <small>Transaksi</small>
         </h1>
         <ol class="breadcrumb">

@@ -211,13 +211,13 @@ $c = $q->row_array();
       <!-- Content Header (Page header) -->
       <section class="content-header">
         <h1>
-          Data Barang
-          <small>Barang</small>
+          Stok Barang
+          <small>Laporan</small>
         </h1>
         <ol class="breadcrumb">
           <li><a href="#"><i class="fa fa-dashboard"></i> Home</a></li>
-          <li><a href="#">Barang</a></li>
-          <li class="active"> Data Barang</li>
+          <li><a href="#">Laporan</a></li>
+          <li class="active"> Stok Barng</li>
         </ol>
       </section>
 
@@ -227,7 +227,7 @@ $c = $q->row_array();
           <div class="col-xs-12">
             <div class="box">
               <div class="box-header">
-                <h3 class="box-title">Data Barang</h3>
+                <h3 class="box-title">Stok Barang</h3>
 
                 <div class="row">
                   <div class="col-md-6">
@@ -267,7 +267,7 @@ $c = $q->row_array();
                     <?php $no = 1;
                     foreach ($data as $z): ?>
                       <tr>
-                        <td><?php echo $no; ?></td>
+                        <td><?= $no++; ?></td>
                         <td><?= $z->barang_kode; ?></td>
                         <td><?= $z->barang_nama; ?></td>
                         <td><?= $z->kategori_nama; ?></td>
